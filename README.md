@@ -1,4 +1,4 @@
-#  Dashboard Finance Personnelle | Excel
+# 📊 Dashboard Finance Personnelle | Excel
 
 Un tableau de bord interactif pour suivre revenus, dépenses, épargne et budget — adapté au contexte sénégalais (FCFA, Wave, Orange Money).
 
@@ -27,7 +27,7 @@ Beaucoup de tutoriels de dashboards Excel utilisent des données US/européennes
 - **Filtres dynamiques (segments)** : Mois et Moyen de paiement, connectés à l'ensemble des graphiques
 - **100% basé sur des Tableaux Croisés Dynamiques** et des formules (`SOMME.SI`, `RECHERCHEV`) — aucune donnée codée en dur
 
-##  Compétences techniques démontrées
+## 🛠️ Compétences techniques démontrées
 
 | Compétence | Application dans le projet |
 |---|---|
